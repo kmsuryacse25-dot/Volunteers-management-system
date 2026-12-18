@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VolunteerHub: Smart Volunteer Management System for NGOs
 
 React + Tailwind frontend, Node/Express API, relational SQL database, JWT auth, AI-based volunteer allocation.
@@ -48,3 +49,6 @@ npm run dev                 # http://localhost:5173  (proxies /api and /uploads 
 - **Database:** this build uses SQLite (zero setup) instead of PostgreSQL/MySQL. The schema is plain relational SQL, so it ports directly; the only SQLite-specific parts are `strftime`, `datetime('now')`, `INSERT OR IGNORE` and `AUTOINCREMENT`, which have direct equivalents in Postgres and MySQL.
 - **Production:** set a strong `JWT_SECRET`, `NODE_ENV=production` (hides the dev reset link), serve behind HTTPS, and store uploads on object storage.
 - **Testing status:** the schema, seed data and AI matching were run and checked against the seeded database. All client files were syntax-checked and bundled to verify imports. The full app (Express routes and React UI in a browser) has not been run end to end yet because package installation was not possible where this was written, so expect to fix small issues on first run.
+=======
+# Volunteers-management-system
+>>>>>>> 8d3c06deeb6410057196ae1e98c737f4102791ac
